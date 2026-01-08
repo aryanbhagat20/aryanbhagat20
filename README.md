@@ -15,9 +15,20 @@
 ---
 
 ## 🛠 Skill Stack
-[![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,mongodb,redis,docker,git,github&theme=light)](https://skillicons.dev)
 
-**Also familiar with:** RESTful API design, basic system design, Linux, CI basics
+### Languages & Frameworks
+[![My Skills](https://skillicons.dev/icons?i=java,spring&theme=light)](https://skillicons.dev)
+
+### Databases & Caching
+[![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=light)](https://skillicons.dev)
+
+### Tools & Platforms
+[![My Skills](https://skillicons.dev/icons?i=git,github,docker,linux&theme=light)](https://skillicons.dev)
+
+**Concepts & Practices:**  
+RESTful API design, OOP, DSA, basic system design, authentication (JWT – basic), clean architecture
+
+
 
 ---
 
@@ -67,9 +78,16 @@
   <a href="https://www.linkedin.com/in/aryanbhagat2708/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=light" />
   </a>
+  <a href="mailto:aryanbhagat2708@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=light" />
+  </a>
   <a href="https://leetcode.com/aryanbhagat20/" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="48"/>
   </a>
+  <a href="https://www.instagram.com/aryan_bhagat_2708/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram&theme=light" />
+  </a>
 </p>
+
 
 
